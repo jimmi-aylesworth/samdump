@@ -1,5 +1,8 @@
 # About
+
 WinApi Dump SAM - SYSTEM - SECURITY registry keys for offline parsing and hash extraction.
+
+_Forked and modified from: https://github.com/h4ms1k/samdump_
 
 ## Instructions
 
@@ -18,3 +21,4 @@ C:\ProgramData\security.save - SECURITY
 ```
 
 You can modify the file names by changing `samdump.cpp`.
+
